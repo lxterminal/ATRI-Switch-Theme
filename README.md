@@ -29,3 +29,4 @@
 
 ## 致谢
 * 底层布局与动效框架基于 Themezer 社区作品 **NX Duo**（by DarkMan_361985）、**Bounce**（by migush）与 **2Simple**（by Limaaa）二次修改适配。
+* 文案以及主题均由Antigravity@Gemini Neon模型生成，已经过老系统实机测试，新系统（17.0.1+）未测试，理论上不会有UI适配问题，但没有虚拟游戏卡UI，请自行添加或等我升级系统再测（划掉）。
