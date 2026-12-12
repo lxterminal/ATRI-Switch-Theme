@@ -41,4 +41,4 @@
 ## 致谢
 * 底层布局与动效框架基于 Themezer 社区作品 **NX Duo**（by DarkMan_361985）、**Bounce**（by migush）与 **2Simple**（by Limaaa）二次修改适配。
 
-* 文案以及主题均由Antigravity@Gemini Neon模型生成。
+* 文案以及主题均由Antigravity@Gemini Neon模型生成，后期人工校订。
