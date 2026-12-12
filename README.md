@@ -8,7 +8,7 @@
 
 | 主界面（下层 WP 横向滚动磁贴 + 居中黑色 Dock） | 锁屏界面（清晰原画） |
 | :---: | :---: |
-| ![Home](previews/showcase_1_home.png) | ![Lock](previews/showcase_2_lock.png) |
+| ![Home](main/2026121223501200_c.jpg) | ![Lock](previews/showcase_2_lock.png) |
 
 | 所有软件（40% 深暗遮罩 + 圆角网格） | 系统设置（恢复左上标题 · 无分割线） |
 | :---: | :---: |
