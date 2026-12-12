@@ -31,6 +31,7 @@
 1. 前往右侧 **[Releases](https://github.com/lxterminal/ATRI-Switch-Theme/releases/latest)** 下载 ATRI_Switch_Theme_17.0.1_v1.0.0.zip 并解压。
 2. 将解压出的 themes 和 switch 两个文件夹直接复制到 NS 内存卡**根目录**（已附带支持 17.0.1 离线安装的 NXThemesInstaller.nro v3.0.2）。
 3. 在 NS 相册打开 **NXThemesInstaller** -> Themes -> ATRI_NXDuo_WithTitle，按 Y 多选全部 7 个 .nxtheme 后按 A 安装，按 + 重启即可生效。
+4. 系统主题设定为“黑色系”即可享用。
 
 ## 注意事项
 > **升级提示**：日后更新 NS 系统固件或大气层前，请先在 NXThemesInstaller 中卸载主题（或删除内存卡 /atmosphere/contents/0100000000001000），避免系统版本不匹配导致开机报错。
