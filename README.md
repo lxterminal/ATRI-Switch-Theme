@@ -2,9 +2,9 @@
 
 一款基于 NX Duo 深度二次适配 **Horizon OS 17.0.1** 的《亚托莉 -我挚爱的时光-》全界面自定义主题包。
 
-![ATRI Switch Theme 2x2 Preview](previews/showcase_banner_2x2.png)
+![ATRI Switch Theme 2x2 演示图](previews/showcase_banner_2x2.png)
 
-## 界面预览
+## 实机示意图
 
 | 主界面（下层横向滚动磁贴 + 居中黑色 Dock） |  系统设置（包含左上标题 · 无分割线） |
 | :---: | :---: |
